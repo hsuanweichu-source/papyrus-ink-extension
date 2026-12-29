@@ -1,0 +1,500 @@
+[
+  {
+    "detector": "one",
+    "region": "F1",
+    "units": "cells",
+    "fields": [
+      "count",
+      "positive"
+    ],
+    "eligible": [
+      250559,
+      53310
+    ],
+    "original": [
+      176128,
+      43490
+    ],
+    "baseline": [
+      35226,
+      17526
+    ],
+    "p05_cutoff": 0.48022669553756714,
+    "old_next_p05": [
+      2454,
+      822
+    ],
+    "old_next_equal": [
+      6964,
+      2228
+    ],
+    "full": {
+      "extra_windows": 130,
+      "area": [
+        65285,
+        9799
+      ],
+      "selected": [
+        13057,
+        3929
+      ],
+      "p05": [
+        2454,
+        999
+      ]
+    },
+    "flex": {
+      "extra_windows": 14,
+      "area": [
+        60109,
+        9734
+      ],
+      "selected": [
+        12022,
+        3758
+      ],
+      "p05": [
+        2479,
+        1000
+      ],
+      "equal": [
+        6964,
+        2452
+      ]
+    },
+    "grid": {
+      "extra_windows": 14,
+      "area": [
+        34816,
+        8229
+      ],
+      "selected": [
+        6964,
+        2879
+      ],
+      "p05": [
+        1794,
+        997
+      ],
+      "equal": [
+        6964,
+        2879
+      ]
+    }
+  },
+  {
+    "detector": "nine",
+    "region": "F1",
+    "units": "cells",
+    "fields": [
+      "count",
+      "positive"
+    ],
+    "eligible": [
+      250559,
+      53310
+    ],
+    "original": [
+      176128,
+      43490
+    ],
+    "baseline": [
+      35226,
+      20056
+    ],
+    "p05_cutoff": 0.6409546732902527,
+    "old_next_p05": [
+      1196,
+      449
+    ],
+    "old_next_equal": [
+      6964,
+      2563
+    ],
+    "full": {
+      "extra_windows": 130,
+      "area": [
+        65285,
+        9799
+      ],
+      "selected": [
+        13057,
+        4745
+      ],
+      "p05": [
+        1196,
+        851
+      ]
+    },
+    "flex": {
+      "extra_windows": 14,
+      "area": [
+        60109,
+        9734
+      ],
+      "selected": [
+        12022,
+        4600
+      ],
+      "p05": [
+        1231,
+        854
+      ],
+      "equal": [
+        6964,
+        3336
+      ]
+    },
+    "grid": {
+      "extra_windows": 14,
+      "area": [
+        34816,
+        8229
+      ],
+      "selected": [
+        6964,
+        3421
+      ],
+      "p05": [
+        1118,
+        822
+      ],
+      "equal": [
+        6964,
+        3421
+      ]
+    }
+  },
+  {
+    "detector": "one",
+    "region": "F2",
+    "units": "cells",
+    "fields": [
+      "count",
+      "positive"
+    ],
+    "eligible": [
+      550412,
+      108837
+    ],
+    "original": [
+      504832,
+      104144
+    ],
+    "baseline": [
+      100967,
+      36223
+    ],
+    "p05_cutoff": 0.2793709635734558,
+    "old_next_p05": [
+      2120,
+      478
+    ],
+    "old_next_equal": [
+      3072,
+      707
+    ],
+    "full": {
+      "extra_windows": 127,
+      "area": [
+        36833,
+        4554
+      ],
+      "selected": [
+        7367,
+        2356
+      ],
+      "p05": [
+        2120,
+        906
+      ]
+    },
+    "flex": {
+      "extra_windows": 8,
+      "area": [
+        31958,
+        4281
+      ],
+      "selected": [
+        6392,
+        2060
+      ],
+      "p05": [
+        2065,
+        908
+      ],
+      "equal": [
+        3072,
+        1199
+      ]
+    },
+    "grid": {
+      "extra_windows": 8,
+      "area": [
+        15360,
+        3860
+      ],
+      "selected": [
+        3072,
+        1338
+      ],
+      "p05": [
+        2152,
+        1001
+      ],
+      "equal": [
+        3072,
+        1338
+      ]
+    }
+  },
+  {
+    "detector": "nine",
+    "region": "F2",
+    "units": "cells",
+    "fields": [
+      "count",
+      "positive"
+    ],
+    "eligible": [
+      550412,
+      108837
+    ],
+    "original": [
+      504832,
+      104144
+    ],
+    "baseline": [
+      100967,
+      44019
+    ],
+    "p05_cutoff": 0.2843344211578369,
+    "old_next_p05": [
+      1441,
+      377
+    ],
+    "old_next_equal": [
+      3072,
+      779
+    ],
+    "full": {
+      "extra_windows": 127,
+      "area": [
+        36833,
+        4554
+      ],
+      "selected": [
+        7367,
+        2495
+      ],
+      "p05": [
+        1441,
+        699
+      ]
+    },
+    "flex": {
+      "extra_windows": 8,
+      "area": [
+        31958,
+        4281
+      ],
+      "selected": [
+        6392,
+        2146
+      ],
+      "p05": [
+        1442,
+        697
+      ],
+      "equal": [
+        3072,
+        1361
+      ]
+    },
+    "grid": {
+      "extra_windows": 8,
+      "area": [
+        15360,
+        3860
+      ],
+      "selected": [
+        3072,
+        1527
+      ],
+      "p05": [
+        1466,
+        787
+      ],
+      "equal": [
+        3072,
+        1527
+      ]
+    }
+  },
+  {
+    "detector": "one",
+    "region": "F3",
+    "units": "cells",
+    "fields": [
+      "count",
+      "positive"
+    ],
+    "eligible": [
+      206361,
+      24492
+    ],
+    "original": [
+      162304,
+      21724
+    ],
+    "baseline": [
+      32461,
+      10458
+    ],
+    "p05_cutoff": 0.6475866436958313,
+    "old_next_p05": [
+      2440,
+      488
+    ],
+    "old_next_equal": [
+      4487,
+      866
+    ],
+    "full": {
+      "extra_windows": 113,
+      "area": [
+        38904,
+        2622
+      ],
+      "selected": [
+        7781,
+        1443
+      ],
+      "p05": [
+        2440,
+        739
+      ]
+    },
+    "flex": {
+      "extra_windows": 12,
+      "area": [
+        34575,
+        2559
+      ],
+      "selected": [
+        6915,
+        1334
+      ],
+      "p05": [
+        2442,
+        692
+      ],
+      "equal": [
+        4487,
+        1101
+      ]
+    },
+    "grid": {
+      "extra_windows": 12,
+      "area": [
+        22432,
+        1387
+      ],
+      "selected": [
+        4487,
+        602
+      ],
+      "p05": [
+        1234,
+        199
+      ],
+      "equal": [
+        4487,
+        602
+      ]
+    }
+  },
+  {
+    "detector": "nine",
+    "region": "F3",
+    "units": "cells",
+    "fields": [
+      "count",
+      "positive"
+    ],
+    "eligible": [
+      206361,
+      24492
+    ],
+    "original": [
+      162304,
+      21724
+    ],
+    "baseline": [
+      32461,
+      11500
+    ],
+    "p05_cutoff": 0.7042936682701111,
+    "old_next_p05": [
+      1984,
+      374
+    ],
+    "old_next_equal": [
+      4487,
+      852
+    ],
+    "full": {
+      "extra_windows": 113,
+      "area": [
+        38904,
+        2622
+      ],
+      "selected": [
+        7781,
+        1518
+      ],
+      "p05": [
+        1984,
+        783
+      ]
+    },
+    "flex": {
+      "extra_windows": 12,
+      "area": [
+        34575,
+        2559
+      ],
+      "selected": [
+        6915,
+        1386
+      ],
+      "p05": [
+        2035,
+        768
+      ],
+      "equal": [
+        4487,
+        1122
+      ]
+    },
+    "grid": {
+      "extra_windows": 12,
+      "area": [
+        22432,
+        1387
+      ],
+      "selected": [
+        4487,
+        651
+      ],
+      "p05": [
+        1032,
+        212
+      ],
+      "equal": [
+        4487,
+        651
+      ]
+    }
+  }
+]
